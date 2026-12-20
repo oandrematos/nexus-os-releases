@@ -4,24 +4,24 @@
   "channel": "stable",
   "updates": [
     {
-      "payload": "{\"schema\":1,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"desktop-linux\",\"arch\":\"x64\",\"version\":\"0.6.1\",\"sequence\":1,\"file\":\"nexus-os-0.6.1-linux-x64.deb\",\"size\":8012362,\"sha256\":\"0edc26c6508c075b5df6be7bd2b23cb21e8f2f5b1e071b25a1add29bbe43398b\"}",
-      "signature": "0wgRVP6brf5Ff9Jyd1ZpiS8mMAEJUn9fe5PWECtl6Z+ENnnIE7VK1evSmQksvWBLQOS3OOV+4re9hkU6tB5dDQ=="
+      "payload": "{\"schema\":1,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"desktop-linux\",\"arch\":\"x64\",\"version\":\"0.6.2\",\"sequence\":2,\"file\":\"nexus-os-0.6.2-linux-x64.deb\",\"size\":8313414,\"sha256\":\"ec8e00784866325085e0bb588a5dc80c16ae75e644820534521884dd24853a68\"}",
+      "signature": "/4ojGpqueEtwO1JQB5qeL9PYwFn8N4SSPVEMuNSouw4ULvzjd4jaM9hAxxDLrN/UFGE8hIKovOJ1YTq5Z7wOAw=="
     },
     {
-      "payload": "{\"schema\":1,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"desktop-linux\",\"arch\":\"x64\",\"version\":\"0.6.1\",\"sequence\":1,\"file\":\"nexus-os-0.6.1-linux-x64.AppImage\",\"size\":89618936,\"sha256\":\"6ea398aee7370f4d36a3e3c2c645532fad7ebaad63c788c1ff589c49834c6a83\"}",
-      "signature": "Y/Hm0GAHsI/4ObCKYyhKuFZ6aJ7bFzATHqQSDJhzabRz7OY74mdCnKRZJcd696RtACND2wd3C0ot37Z8WoRvAA=="
+      "payload": "{\"schema\":1,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"desktop-linux\",\"arch\":\"x64\",\"version\":\"0.6.2\",\"sequence\":2,\"file\":\"nexus-os-0.6.2-linux-x64.AppImage\",\"size\":89926136,\"sha256\":\"8b5590af480d26145ff18c7feb369b3d989d8779e51cc48ba859c0815649f7db\"}",
+      "signature": "zr809SW1Nfbi6Jb08zIjIBnrc9SOXNDDf7Xo+KeL8EYu8F1Sfepay1hWkL3stH2u6YsHOftd1LXxicnqHnQTDg=="
     },
     {
-      "payload": "{\"schema\":1,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"desktop-windows\",\"arch\":\"x64\",\"version\":\"0.6.1\",\"sequence\":1,\"file\":\"nexus-os-0.6.1-windows-x64.msi\",\"size\":7786496,\"sha256\":\"da53e99a20c9d6fbcce416337ddaa7b444bae337a4a658100891ea43331630de\"}",
-      "signature": "pZ5yRGRc75RiGee0fDc5FlKsN/lHPndBus50EPOwTuai2Bn1jBieiPQ6H7Wvk1hgROauid3gvRPabVHZvoJoAQ=="
+      "payload": "{\"schema\":1,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"desktop-windows\",\"arch\":\"x64\",\"version\":\"0.6.2\",\"sequence\":2,\"file\":\"nexus-os-0.6.2-windows-x64.msi\",\"size\":8032256,\"sha256\":\"ccbb92fcbf5de8e40e38c0e484cd09a1e9b2d7d7acbd733c4cb556c3908b9dbf\"}",
+      "signature": "FSxYXUTBUThkWj4kuLgXZYQgM2cZPf1X0ttva7ELjhJXWEsw+hQPZfWYG93Y7A4IuGOSgA6RuSm1ZPTHnMBrBQ=="
     },
     {
-      "payload": "{\"schema\":1,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"desktop-windows\",\"arch\":\"x64\",\"version\":\"0.6.1\",\"sequence\":1,\"file\":\"nexus-os-0.6.1-windows-x64-setup.exe\",\"size\":6865540,\"sha256\":\"dc8d4f6fb4b0570bffd3d70b58576955d50923facfb4d793c2f173bd9b8cc74a\"}",
-      "signature": "VHCmw1PUkyTavEMBN6xSJd21kjp3ml0UnABF6V48rvG0YfsFcquO1Ophd9PjPoMasD+/qJRcsQh65FaOOHSgAg=="
+      "payload": "{\"schema\":1,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"desktop-windows\",\"arch\":\"x64\",\"version\":\"0.6.2\",\"sequence\":2,\"file\":\"nexus-os-0.6.2-windows-x64-setup.exe\",\"size\":7058033,\"sha256\":\"10a68b0ebd72eae537c358607b449ef49479b93ffed2de019950c381669a61f1\"}",
+      "signature": "5vZmg+838XtcS6XsNC+Tu4i+kae8DWeA6mTvMv/5gCOE3qN/1xlgZathO6W2b22tjpe3UBXi+S7Hkcnbzo9uDw=="
     },
     {
-      "payload": "{\"schema\":1,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"system-ota\",\"arch\":\"x64\",\"version\":\"0.6.1\",\"sequence\":1,\"file\":\"nexus-os-0.6.1-system-ota-x64.squashfs\",\"size\":1556230144,\"sha256\":\"a3f307215e5bb3d4c04360ba200f3543ce875778dd2fccb8227d501e0d4ee455\"}",
-      "signature": "D/IZCIkho8gJvJgTu5SKTB0rPOZTGJSIE9hrMzkxqqGGiaUr+OpNPt8Q1SxzWusoZnGx1ZslnTrIkwFkSrJ9Cw=="
+      "payload": "{\"schema\":1,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"system-ota\",\"arch\":\"x64\",\"version\":\"0.6.2\",\"sequence\":2,\"file\":\"nexus-os-0.6.2-system-ota-x64.squashfs\",\"size\":1599324160,\"sha256\":\"227279810d4bbbfb77b81755c6de3479f1f6557cfea9c649d15719c5c0892786\"}",
+      "signature": "cfuFb8W1fNZAy8UfOAyrkz6Lr/x7fXJaX5p/wOw9aIgHR8sdlyjsKlkM+X/VLvshYVSGoWNxG+d0yJ1gEe/WCw=="
     }
   ]
 }
