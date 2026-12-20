@@ -2,5 +2,14 @@
   "schema": 1,
   "product": "nexus-os",
   "channel": "stable",
-  "updates": []
+  "updates": [
+    {
+      "payload": "{\"schema\":1,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"desktop-linux\",\"arch\":\"x64\",\"version\":\"0.6.1\",\"sequence\":1,\"file\":\"nexus-os-0.6.1-linux-x64.deb\",\"size\":8012362,\"sha256\":\"0edc26c6508c075b5df6be7bd2b23cb21e8f2f5b1e071b25a1add29bbe43398b\"}",
+      "signature": "0wgRVP6brf5Ff9Jyd1ZpiS8mMAEJUn9fe5PWECtl6Z+ENnnIE7VK1evSmQksvWBLQOS3OOV+4re9hkU6tB5dDQ=="
+    },
+    {
+      "payload": "{\"schema\":1,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"desktop-linux\",\"arch\":\"x64\",\"version\":\"0.6.1\",\"sequence\":1,\"file\":\"nexus-os-0.6.1-linux-x64.AppImage\",\"size\":89618936,\"sha256\":\"6ea398aee7370f4d36a3e3c2c645532fad7ebaad63c788c1ff589c49834c6a83\"}",
+      "signature": "Y/Hm0GAHsI/4ObCKYyhKuFZ6aJ7bFzATHqQSDJhzabRz7OY74mdCnKRZJcd696RtACND2wd3C0ot37Z8WoRvAA=="
+    }
+  ]
 }
