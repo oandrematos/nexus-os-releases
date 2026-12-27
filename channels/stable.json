@@ -4,24 +4,20 @@
   "channel": "stable",
   "updates": [
     {
-      "payload": "{\"schema\":1,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"desktop-linux\",\"arch\":\"x64\",\"version\":\"0.6.2\",\"sequence\":2,\"file\":\"nexus-os-0.6.2-linux-x64.deb\",\"size\":8313414,\"sha256\":\"ec8e00784866325085e0bb588a5dc80c16ae75e644820534521884dd24853a68\"}",
-      "signature": "/4ojGpqueEtwO1JQB5qeL9PYwFn8N4SSPVEMuNSouw4ULvzjd4jaM9hAxxDLrN/UFGE8hIKovOJ1YTq5Z7wOAw=="
+      "payload": "{\"schema\":1,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"desktop-linux\",\"arch\":\"x64\",\"version\":\"0.9.0\",\"sequence\":3,\"file\":\"nexus-os-0.9.0-linux-x64.deb\",\"size\":8317498,\"sha256\":\"3450ff967c23b06f3716a9930c0159e837281ece72d09bd244db12be1ec92910\"}",
+      "signature": "NLu3vngw0aziuvbRj5IkwAT3xwaM6bZ44KVpDV7AHuhorbABoEhAcFrW3YLP3VIc6+rTHHqkrSrf+QbQIML/Cg=="
     },
     {
-      "payload": "{\"schema\":1,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"desktop-linux\",\"arch\":\"x64\",\"version\":\"0.6.2\",\"sequence\":2,\"file\":\"nexus-os-0.6.2-linux-x64.AppImage\",\"size\":89926136,\"sha256\":\"8b5590af480d26145ff18c7feb369b3d989d8779e51cc48ba859c0815649f7db\"}",
-      "signature": "zr809SW1Nfbi6Jb08zIjIBnrc9SOXNDDf7Xo+KeL8EYu8F1Sfepay1hWkL3stH2u6YsHOftd1LXxicnqHnQTDg=="
+      "payload": "{\"schema\":1,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"desktop-windows\",\"arch\":\"x64\",\"version\":\"0.9.0\",\"sequence\":3,\"file\":\"nexus-os-0.9.0-windows-x64.msi\",\"size\":8019968,\"sha256\":\"ee7554ad9665fd9a8aaa82ad7e84cfdc94199d9caa5462695f6884ea0a2ffba4\"}",
+      "signature": "EBKLW5EicB0fpQiIRVAFzFPFE2pw5T1tAsdk1nNjBA1ZY9dbgPTUDUDIMcytEpcXfDU1PWdRMhkMdzO9iCKhDA=="
     },
     {
-      "payload": "{\"schema\":1,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"desktop-windows\",\"arch\":\"x64\",\"version\":\"0.6.2\",\"sequence\":2,\"file\":\"nexus-os-0.6.2-windows-x64.msi\",\"size\":8032256,\"sha256\":\"ccbb92fcbf5de8e40e38c0e484cd09a1e9b2d7d7acbd733c4cb556c3908b9dbf\"}",
-      "signature": "FSxYXUTBUThkWj4kuLgXZYQgM2cZPf1X0ttva7ELjhJXWEsw+hQPZfWYG93Y7A4IuGOSgA6RuSm1ZPTHnMBrBQ=="
+      "payload": "{\"schema\":1,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"system-ota\",\"arch\":\"x64\",\"version\":\"0.9.0\",\"sequence\":3,\"file\":\"nexus-os-0.9.0-system-ota-x64.squashfs\",\"size\":1599500288,\"sha256\":\"db8a1172319b542f09edd2747982e383b0605de813e04b2c9d897d60a3406253\"}",
+      "signature": "O22lLgMGnp1UUytrY7q5ZbDETCe0EPTWSVdWA+gXmqXt25N1Ji4A1OPbJ3IEDdRRvsdSHaUtopRpo/qoSTWKAQ=="
     },
     {
-      "payload": "{\"schema\":1,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"desktop-windows\",\"arch\":\"x64\",\"version\":\"0.6.2\",\"sequence\":2,\"file\":\"nexus-os-0.6.2-windows-x64-setup.exe\",\"size\":7058033,\"sha256\":\"10a68b0ebd72eae537c358607b449ef49479b93ffed2de019950c381669a61f1\"}",
-      "signature": "5vZmg+838XtcS6XsNC+Tu4i+kae8DWeA6mTvMv/5gCOE3qN/1xlgZathO6W2b22tjpe3UBXi+S7Hkcnbzo9uDw=="
-    },
-    {
-      "payload": "{\"schema\":1,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"system-ota\",\"arch\":\"x64\",\"version\":\"0.6.2\",\"sequence\":2,\"file\":\"nexus-os-0.6.2-system-ota-x64.squashfs\",\"size\":1599324160,\"sha256\":\"227279810d4bbbfb77b81755c6de3479f1f6557cfea9c649d15719c5c0892786\"}",
-      "signature": "cfuFb8W1fNZAy8UfOAyrkz6Lr/x7fXJaX5p/wOw9aIgHR8sdlyjsKlkM+X/VLvshYVSGoWNxG+d0yJ1gEe/WCw=="
+      "payload": "{\"schema\":1,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"system-image\",\"arch\":\"x64\",\"version\":\"0.9.0\",\"sequence\":3,\"file\":\"nexus-os-desktop-0.9.0-trixie-amd64.iso\",\"size\":1770004480,\"sha256\":\"64fd3b1d56caa9495ab33169f9705537f92ad8a2dce1509c82bfb79656f74802\"}",
+      "signature": "txr0DHRsD29K1Str7Ac1ywpj61bwGG37I3NhNVNAZnvsbKe1KVOLMqp0DWse9RbkGYYx0VGcU9wnZkHcCmcXAg=="
     }
   ]
 }
