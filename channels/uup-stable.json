@@ -14,6 +14,10 @@
     {
       "payload": "{\"schema\":2,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"os-quality\",\"arch\":\"x64\",\"kind\":\"quality\",\"version\":\"0.9.3\",\"sequence\":6,\"requiresReboot\":false,\"requiresReload\":true,\"publishedAt\":\"2026-12-28T02:58:07.347Z\",\"notes\":\"Modo Leve automático para RV415/hardware básico (desliga blur/saturate/drop-shadow/animações), correção real do toggle Transparência no Aero, TrayClock por minuto e script de ISO com GPU Radeon + zstd sem picom.\",\"file\":\"nexus-os-0.9.3-quality-full.tar.gz\",\"size\":12488055,\"sha256\":\"84bd17414996789ad6edb075c2954c7113e0f819fbb32d21beabbbbf27d8de00\",\"treeSha256\":\"b58675115bda20fb0a8c1c49a61b8bd6799d449381ec5ce825c721cfb38d5385\",\"deltas\":[{\"fromVersion\":\"0.9.2\",\"fromSequence\":5,\"algo\":\"file-delta-tgz\",\"file\":\"nexus-os-0.9.3-quality-delta-from-0.9.2.tar.gz\",\"size\":236300,\"sha256\":\"725362564b2ac1437a41553e2fc8d76e51e16c3f2f41677be0014f595e0b7e87\"}]}",
       "signature": "eotMMvBnIoehrJx8qptO3fG66gfAnwu5NpzfevaHCnVmXWecY+Y753BH+pkJr8F4tZnWxM0yZxk/IvmSYv8cBg=="
+    },
+    {
+      "payload": "{\"schema\":2,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"os-quality\",\"arch\":\"x64\",\"kind\":\"quality\",\"version\":\"0.9.4\",\"sequence\":7,\"requiresReboot\":false,\"requiresReload\":true,\"publishedAt\":\"2026-12-28T03:15:18.376Z\",\"notes\":\"Desligar/Reiniciar/Suspender/Bloquear reais no Linux, correcao critica do fetch /api/system/* local no Tauri e remocao do texto de navegador no SO.\",\"file\":\"nexus-os-0.9.4-quality-full.tar.gz\",\"size\":12490895,\"sha256\":\"25aab5914a36b7a1b4b650c1b7cc1717ed690397957fd6f7ce7987cece597050\",\"treeSha256\":\"a9bfed14687e3dfe381e55a83b1676339efcc5c61e04f30487d5a8b80078b708\",\"deltas\":[{\"fromVersion\":\"0.9.3\",\"fromSequence\":6,\"algo\":\"file-delta-tgz\",\"file\":\"nexus-os-0.9.4-quality-delta-from-0.9.3.tar.gz\",\"size\":208365,\"sha256\":\"c7f0dae7d49fd9ccd170938465bcbd4f26225d3baa45bcbde50ccc7dc370eb39\"}]}",
+      "signature": "30UjExeH7rVVjkVaI0BjzPOMHruIbssxwnzrfxRCH/cChp/+Cf4Rs0zjx/o9RJJVrAWRJyjsjX8xYUSExXrcAQ=="
     }
   ]
 }
