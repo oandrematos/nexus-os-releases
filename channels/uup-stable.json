@@ -30,6 +30,10 @@
     {
       "payload": "{\"schema\":2,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"os-quality\",\"arch\":\"x64\",\"kind\":\"quality\",\"version\":\"0.9.7\",\"sequence\":10,\"requiresReboot\":false,\"requiresReload\":true,\"publishedAt\":\"2026-12-28T11:27:36.029Z\",\"notes\":\"Suíte completa de 40 ícones Liquid Glass (Pixel): 20 Aero Liquid Glass + 20 macOS 27 Tahoe (64x64, zero <filter>, launcher/update/settings/trash/games/purble/store unificados)\",\"file\":\"nexus-os-0.9.7-quality-full.tar.gz\",\"size\":12546546,\"sha256\":\"24965dc5426d830dc9d2fa4af9d8c7634bdfd1c1ae692b33bd3f23fc0a8ef45e\",\"treeSha256\":\"1754f19e56cee92136d7fe1640fbf76e482935e8c2a9c3dadbc13840d30b5d71\",\"deltas\":[{\"fromVersion\":\"0.9.6\",\"fromSequence\":9,\"algo\":\"file-delta-tgz\",\"file\":\"nexus-os-0.9.7-quality-delta-from-0.9.6.tar.gz\",\"size\":277127,\"sha256\":\"988f86eec7e664a942c2fb7c6e39c396fa5f56d599fb5edbb1e11c0096ac987d\"}]}",
       "signature": "e1uWRpk5WtlS7m8IstFMm+ErACSFDh1LdO6a/HVkFuz0NYkmP9zECPP5Hkg6TR+WIaGoOcwycTIjXQ3LkL/eDA=="
+    },
+    {
+      "payload": "{\"schema\":2,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"os-quality\",\"arch\":\"x64\",\"kind\":\"quality\",\"version\":\"0.9.8\",\"sequence\":11,\"requiresReboot\":false,\"requiresReload\":true,\"publishedAt\":\"2026-12-28T15:54:55.068Z\",\"notes\":\"Seletor de sessão gráfica X11 (Openbox) / Wayland (labwc) / Wayland (Ferron experimental) com aviso de reinício, suporte labwc na ISO e instalador opcional separado do Ferron\",\"file\":\"nexus-os-0.9.8-quality-full.tar.gz\",\"size\":12555863,\"sha256\":\"0ca7a28d05e040f1f6af4b220633dd923aa7553105b206d26874e0cd0c765308\",\"treeSha256\":\"0e3e975ac53a3c3f5791fd6483eec7d6adde94240d570c14049f8cd3a6bd12ce\",\"deltas\":[{\"fromVersion\":\"0.9.7\",\"fromSequence\":10,\"algo\":\"file-delta-tgz\",\"file\":\"nexus-os-0.9.8-quality-delta-from-0.9.7.tar.gz\",\"size\":272979,\"sha256\":\"a9f0826902f4905dbd9bb1da62b023ac2c919f8aa272fbaca576eb7b20a4074e\"}]}",
+      "signature": "dRYJnxeyrSHFkRNqcjO1E11mwsoZO2w9XuyS2/EivhBBvnPISke6UlbAlKbwQJnuRZo/f/UQwGk0QigG/NNRBA=="
     }
   ]
 }
