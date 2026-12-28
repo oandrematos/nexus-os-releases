@@ -10,6 +10,10 @@
     {
       "payload": "{\"schema\":2,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"desktop-linux\",\"arch\":\"x64\",\"kind\":\"cumulative\",\"version\":\"0.9.2\",\"sequence\":5,\"requiresReboot\":true,\"requiresReload\":false,\"publishedAt\":\"2026-12-28T02:23:02.666Z\",\"notes\":\"Pacote nativo Nexus OS v0.9.2 com motor Nexus Update (Android Híbrido) e delta binário zstd.\",\"file\":\"nexus-os-0.9.2-linux-x64.deb\",\"size\":8327594,\"sha256\":\"cbcadcc9377811c9fb68111ef8eb1528fa678f27c54a80a1a5c7053970517907\",\"deltas\":[{\"fromVersion\":\"0.9.1\",\"fromSequence\":4,\"fromSha256\":\"93a4c1776f245162209972679db769acbc8973f34c0acea82570ed2b74eddf88\",\"algo\":\"zstd-patch\",\"file\":\"nexus-os-0.9.2-linux-x64.deb.delta-from-0.9.1.zst\",\"size\":4317641,\"sha256\":\"13f60f500d5f5a7282dbf26de8535ed4512bc5b1503c0de82c6e6d570bfedb2b\"}]}",
       "signature": "UxeDpq+NFRsxjLPpJB1jpEeRlLa7tSwEchZDf/eG9qLP15VEox0f0lubP7mEKNhG/V3Xk1pXwJXttbpnM/SsBA=="
+    },
+    {
+      "payload": "{\"schema\":2,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"os-quality\",\"arch\":\"x64\",\"kind\":\"quality\",\"version\":\"0.9.3\",\"sequence\":6,\"requiresReboot\":false,\"requiresReload\":true,\"publishedAt\":\"2026-12-28T02:58:07.347Z\",\"notes\":\"Modo Leve automático para RV415/hardware básico (desliga blur/saturate/drop-shadow/animações), correção real do toggle Transparência no Aero, TrayClock por minuto e script de ISO com GPU Radeon + zstd sem picom.\",\"file\":\"nexus-os-0.9.3-quality-full.tar.gz\",\"size\":12488055,\"sha256\":\"84bd17414996789ad6edb075c2954c7113e0f819fbb32d21beabbbbf27d8de00\",\"treeSha256\":\"b58675115bda20fb0a8c1c49a61b8bd6799d449381ec5ce825c721cfb38d5385\",\"deltas\":[{\"fromVersion\":\"0.9.2\",\"fromSequence\":5,\"algo\":\"file-delta-tgz\",\"file\":\"nexus-os-0.9.3-quality-delta-from-0.9.2.tar.gz\",\"size\":236300,\"sha256\":\"725362564b2ac1437a41553e2fc8d76e51e16c3f2f41677be0014f595e0b7e87\"}]}",
+      "signature": "eotMMvBnIoehrJx8qptO3fG66gfAnwu5NpzfevaHCnVmXWecY+Y753BH+pkJr8F4tZnWxM0yZxk/IvmSYv8cBg=="
     }
   ]
 }
