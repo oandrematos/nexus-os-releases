@@ -22,6 +22,10 @@
     {
       "payload": "{\"schema\":2,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"os-quality\",\"arch\":\"x64\",\"kind\":\"quality\",\"version\":\"0.9.5\",\"sequence\":8,\"requiresReboot\":false,\"requiresReload\":true,\"publishedAt\":\"2026-12-28T04:04:33.683Z\",\"notes\":\"Novos icones Aero Liquid Glass (Configuracoes e Nexus Update por Pixel), Capsula de Cotas de IA local (Skuld/Antigravity + CLIs sem envio de tokens), Spotlight com chips Ctrl+1..4 e calculadora inline.\",\"file\":\"nexus-os-0.9.5-quality-full.tar.gz\",\"size\":12502698,\"sha256\":\"ba33f735b6902c65699b8af47f5118d6a49ac926b95507f9a347133619ba072b\",\"treeSha256\":\"3e8262a1f034878c08e9029454610a9fa9a96b1e446411f65bd3b89a22592c4f\",\"deltas\":[{\"fromVersion\":\"0.9.4\",\"fromSequence\":7,\"algo\":\"file-delta-tgz\",\"file\":\"nexus-os-0.9.5-quality-delta-from-0.9.4.tar.gz\",\"size\":269270,\"sha256\":\"74a5c6a565551ff977f1460382d06aafd9850d999cc8528d5a545deba81b22fc\"}]}",
       "signature": "TTIiiWM+EXtTd//OXvSO76R7ivjidhQblZWzpzhtIHbBJAB5N2TkbB1WLi5aoedsTxG133PiU1+XxD31NiN8CQ=="
+    },
+    {
+      "payload": "{\"schema\":2,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"os-quality\",\"arch\":\"x64\",\"kind\":\"quality\",\"version\":\"0.9.6\",\"sequence\":9,\"requiresReboot\":false,\"requiresReload\":true,\"publishedAt\":\"2026-12-28T11:04:23.471Z\",\"notes\":\"Ocultação inteligente opcional do Dock (macOS), Prateleira temporária na barra de menus, fita elástica no magnify e curvas refinadas do Gênio (Muelle MIT)\",\"file\":\"nexus-os-0.9.6-quality-full.tar.gz\",\"size\":12509877,\"sha256\":\"f7927b976345fb147fd848f4122963eb7df1452d02b3e41b96218bc13ec07b44\",\"treeSha256\":\"ece2f38c373fa4bdee10630c6449da4d9362ba349358752093a4068223cd9847\",\"deltas\":[{\"fromVersion\":\"0.9.5\",\"fromSequence\":8,\"algo\":\"file-delta-tgz\",\"file\":\"nexus-os-0.9.6-quality-delta-from-0.9.5.tar.gz\",\"size\":239426,\"sha256\":\"d963ef86e0f7b74d54f7b26ebb6627aa748519eaddb20c03ca1ad83062573d55\"}]}",
+      "signature": "bRNMxriQOIkUD10ipt6rTseJKrLc2HG6e5DZIiplk/kj5/01Al92Rc1aVeptJ6qF6NE+6adrnpf4Yp4MVuEXAQ=="
     }
   ]
 }
