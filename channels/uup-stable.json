@@ -26,6 +26,10 @@
     {
       "payload": "{\"schema\":2,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"os-quality\",\"arch\":\"x64\",\"kind\":\"quality\",\"version\":\"0.9.6\",\"sequence\":9,\"requiresReboot\":false,\"requiresReload\":true,\"publishedAt\":\"2026-12-28T11:04:23.471Z\",\"notes\":\"Ocultação inteligente opcional do Dock (macOS), Prateleira temporária na barra de menus, fita elástica no magnify e curvas refinadas do Gênio (Muelle MIT)\",\"file\":\"nexus-os-0.9.6-quality-full.tar.gz\",\"size\":12509877,\"sha256\":\"f7927b976345fb147fd848f4122963eb7df1452d02b3e41b96218bc13ec07b44\",\"treeSha256\":\"ece2f38c373fa4bdee10630c6449da4d9362ba349358752093a4068223cd9847\",\"deltas\":[{\"fromVersion\":\"0.9.5\",\"fromSequence\":8,\"algo\":\"file-delta-tgz\",\"file\":\"nexus-os-0.9.6-quality-delta-from-0.9.5.tar.gz\",\"size\":239426,\"sha256\":\"d963ef86e0f7b74d54f7b26ebb6627aa748519eaddb20c03ca1ad83062573d55\"}]}",
       "signature": "bRNMxriQOIkUD10ipt6rTseJKrLc2HG6e5DZIiplk/kj5/01Al92Rc1aVeptJ6qF6NE+6adrnpf4Yp4MVuEXAQ=="
+    },
+    {
+      "payload": "{\"schema\":2,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"os-quality\",\"arch\":\"x64\",\"kind\":\"quality\",\"version\":\"0.9.7\",\"sequence\":10,\"requiresReboot\":false,\"requiresReload\":true,\"publishedAt\":\"2026-12-28T11:27:36.029Z\",\"notes\":\"Suíte completa de 40 ícones Liquid Glass (Pixel): 20 Aero Liquid Glass + 20 macOS 27 Tahoe (64x64, zero <filter>, launcher/update/settings/trash/games/purble/store unificados)\",\"file\":\"nexus-os-0.9.7-quality-full.tar.gz\",\"size\":12546546,\"sha256\":\"24965dc5426d830dc9d2fa4af9d8c7634bdfd1c1ae692b33bd3f23fc0a8ef45e\",\"treeSha256\":\"1754f19e56cee92136d7fe1640fbf76e482935e8c2a9c3dadbc13840d30b5d71\",\"deltas\":[{\"fromVersion\":\"0.9.6\",\"fromSequence\":9,\"algo\":\"file-delta-tgz\",\"file\":\"nexus-os-0.9.7-quality-delta-from-0.9.6.tar.gz\",\"size\":277127,\"sha256\":\"988f86eec7e664a942c2fb7c6e39c396fa5f56d599fb5edbb1e11c0096ac987d\"}]}",
+      "signature": "e1uWRpk5WtlS7m8IstFMm+ErACSFDh1LdO6a/HVkFuz0NYkmP9zECPP5Hkg6TR+WIaGoOcwycTIjXQ3LkL/eDA=="
     }
   ]
 }
