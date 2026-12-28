@@ -46,6 +46,10 @@
     {
       "payload": "{\"schema\":2,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"os-quality\",\"arch\":\"x64\",\"kind\":\"quality\",\"version\":\"0.9.11\",\"sequence\":14,\"requiresReboot\":false,\"requiresReload\":true,\"publishedAt\":\"2026-12-28T19:41:50.152Z\",\"notes\":\"Física tátil direcional nos botões .nx-btn (corpo 150ms, reflexo 190ms, razão 9:1 inspirada no KDE Oxygen Materials) e pílula deslizante reversível com mola navPill na barra lateral do Painel de Controle.\",\"file\":\"nexus-os-0.9.11-quality-full.tar.gz\",\"size\":12562811,\"sha256\":\"95cbc283c4071933f30a2e3218b565d0b704fdb0291b5f252d6efa66c0fd8f47\",\"treeSha256\":\"04f13040b822df2bf6d39f7f8f720502f4df7379fb2ffacce7be17e6fb5099d0\",\"deltas\":[{\"fromVersion\":\"0.9.10\",\"fromSequence\":13,\"algo\":\"file-delta-tgz\",\"file\":\"nexus-os-0.9.11-quality-delta-from-0.9.10.tar.gz\",\"size\":243191,\"sha256\":\"20d2b2d58ec278777dcc39b00a08dcc654d3cbbe1ca01cca1623980b1c656659\"}]}",
       "signature": "ODX/Zk7pNtIci/g6tWsHxv7lZwiREa8HegoGs/NFdItcdeGtKQ0DIvCORS13avd9EixVkTQr6G8LyfTi7BUnBA=="
+    },
+    {
+      "payload": "{\"schema\":2,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"os-quality\",\"arch\":\"x64\",\"kind\":\"quality\",\"version\":\"0.9.12\",\"sequence\":15,\"requiresReboot\":false,\"requiresReload\":true,\"publishedAt\":\"2026-12-28T20:03:12.784Z\",\"notes\":\"Detecção automática trixie/forky em /etc/os-release (KDE Plasma 6.3 no Stable, 6.7 no Next sem aviso 6.5+) e builder separado system-os/build-forky-iso.sh.\",\"file\":\"nexus-os-0.9.12-quality-full.tar.gz\",\"size\":12565686,\"sha256\":\"6e1e8a6ac155be8c0df023903dd962d8aa054e0a7935e177e218c586d12633a0\",\"treeSha256\":\"8296011a15aa32d85e5553de740833c11dd3085a76127c2fbf0f7914a55201ff\",\"deltas\":[{\"fromVersion\":\"0.9.11\",\"fromSequence\":14,\"algo\":\"file-delta-tgz\",\"file\":\"nexus-os-0.9.12-quality-delta-from-0.9.11.tar.gz\",\"size\":197267,\"sha256\":\"68a06aefaa162bef95a212248da1e68c01f9265e16a8a7837aa264a99eb9c9f6\"}]}",
+      "signature": "vWiPG8ZBqtdkfZGNGfBee+PFvx0TLxgyaaTeTdUylX9yqtPP0Of7QqPDe2JYcQkGqEoBK6mwVihTZyAGG5j/Bg=="
     }
   ]
 }
