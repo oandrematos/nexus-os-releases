@@ -18,6 +18,10 @@
     {
       "payload": "{\"schema\":2,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"os-quality\",\"arch\":\"x64\",\"kind\":\"quality\",\"version\":\"0.9.4\",\"sequence\":7,\"requiresReboot\":false,\"requiresReload\":true,\"publishedAt\":\"2026-12-28T03:15:18.376Z\",\"notes\":\"Desligar/Reiniciar/Suspender/Bloquear reais no Linux, correcao critica do fetch /api/system/* local no Tauri e remocao do texto de navegador no SO.\",\"file\":\"nexus-os-0.9.4-quality-full.tar.gz\",\"size\":12490895,\"sha256\":\"25aab5914a36b7a1b4b650c1b7cc1717ed690397957fd6f7ce7987cece597050\",\"treeSha256\":\"a9bfed14687e3dfe381e55a83b1676339efcc5c61e04f30487d5a8b80078b708\",\"deltas\":[{\"fromVersion\":\"0.9.3\",\"fromSequence\":6,\"algo\":\"file-delta-tgz\",\"file\":\"nexus-os-0.9.4-quality-delta-from-0.9.3.tar.gz\",\"size\":208365,\"sha256\":\"c7f0dae7d49fd9ccd170938465bcbd4f26225d3baa45bcbde50ccc7dc370eb39\"}]}",
       "signature": "30UjExeH7rVVjkVaI0BjzPOMHruIbssxwnzrfxRCH/cChp/+Cf4Rs0zjx/o9RJJVrAWRJyjsjX8xYUSExXrcAQ=="
+    },
+    {
+      "payload": "{\"schema\":2,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"os-quality\",\"arch\":\"x64\",\"kind\":\"quality\",\"version\":\"0.9.5\",\"sequence\":8,\"requiresReboot\":false,\"requiresReload\":true,\"publishedAt\":\"2026-12-28T04:04:33.683Z\",\"notes\":\"Novos icones Aero Liquid Glass (Configuracoes e Nexus Update por Pixel), Capsula de Cotas de IA local (Skuld/Antigravity + CLIs sem envio de tokens), Spotlight com chips Ctrl+1..4 e calculadora inline.\",\"file\":\"nexus-os-0.9.5-quality-full.tar.gz\",\"size\":12502698,\"sha256\":\"ba33f735b6902c65699b8af47f5118d6a49ac926b95507f9a347133619ba072b\",\"treeSha256\":\"3e8262a1f034878c08e9029454610a9fa9a96b1e446411f65bd3b89a22592c4f\",\"deltas\":[{\"fromVersion\":\"0.9.4\",\"fromSequence\":7,\"algo\":\"file-delta-tgz\",\"file\":\"nexus-os-0.9.5-quality-delta-from-0.9.4.tar.gz\",\"size\":269270,\"sha256\":\"74a5c6a565551ff977f1460382d06aafd9850d999cc8528d5a545deba81b22fc\"}]}",
+      "signature": "TTIiiWM+EXtTd//OXvSO76R7ivjidhQblZWzpzhtIHbBJAB5N2TkbB1WLi5aoedsTxG133PiU1+XxD31NiN8CQ=="
     }
   ]
 }
