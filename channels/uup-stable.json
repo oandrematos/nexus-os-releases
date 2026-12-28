@@ -34,6 +34,10 @@
     {
       "payload": "{\"schema\":2,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"os-quality\",\"arch\":\"x64\",\"kind\":\"quality\",\"version\":\"0.9.8\",\"sequence\":11,\"requiresReboot\":false,\"requiresReload\":true,\"publishedAt\":\"2026-12-28T15:54:55.068Z\",\"notes\":\"Seletor de sessão gráfica X11 (Openbox) / Wayland (labwc) / Wayland (Ferron experimental) com aviso de reinício, suporte labwc na ISO e instalador opcional separado do Ferron\",\"file\":\"nexus-os-0.9.8-quality-full.tar.gz\",\"size\":12555863,\"sha256\":\"0ca7a28d05e040f1f6af4b220633dd923aa7553105b206d26874e0cd0c765308\",\"treeSha256\":\"0e3e975ac53a3c3f5791fd6483eec7d6adde94240d570c14049f8cd3a6bd12ce\",\"deltas\":[{\"fromVersion\":\"0.9.7\",\"fromSequence\":10,\"algo\":\"file-delta-tgz\",\"file\":\"nexus-os-0.9.8-quality-delta-from-0.9.7.tar.gz\",\"size\":272979,\"sha256\":\"a9f0826902f4905dbd9bb1da62b023ac2c919f8aa272fbaca576eb7b20a4074e\"}]}",
       "signature": "dRYJnxeyrSHFkRNqcjO1E11mwsoZO2w9XuyS2/EivhBBvnPISke6UlbAlKbwQJnuRZo/f/UQwGk0QigG/NNRBA=="
+    },
+    {
+      "payload": "{\"schema\":2,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"os-quality\",\"arch\":\"x64\",\"kind\":\"quality\",\"version\":\"0.9.9\",\"sequence\":12,\"requiresReboot\":false,\"requiresReload\":true,\"publishedAt\":\"2026-12-28T16:12:32.214Z\",\"notes\":\"Dock nativo opcional Muelle 0.1.55 (MIT, SHA-256 verificado) para Windows, instalador oficial do Ferron corrigido (crates/compositor/install-sddm.sh) e base para ISO v0.9.9 com Wayland (labwc)\",\"file\":\"nexus-os-0.9.9-quality-full.tar.gz\",\"size\":12556325,\"sha256\":\"ea441facc515990ace1e1368163349110647b8f6921a2b2d63a976f709147b8f\",\"treeSha256\":\"27aea0f55c97453a3215449f0825aad7eb242cde62b3532aaeea26404379b72a\",\"deltas\":[{\"fromVersion\":\"0.9.8\",\"fromSequence\":11,\"algo\":\"file-delta-tgz\",\"file\":\"nexus-os-0.9.9-quality-delta-from-0.9.8.tar.gz\",\"size\":217083,\"sha256\":\"3ad120f20b54f5fa857a1f64c861c17574d5ae05a1b6bc71b20c239dcb7edfc9\"}]}",
+      "signature": "5syvPRvI19QI+8ZqeDyEHxcmQpXXxKdIC0x++/zzrCAszFDpfmsx7bx1zsASh5TnImoCsEocMSuYVULzxzQBCg=="
     }
   ]
 }
