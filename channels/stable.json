@@ -4,8 +4,8 @@
   "channel": "stable",
   "updates": [
     {
-      "payload": "{\"schema\":1,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"desktop-linux\",\"arch\":\"x64\",\"version\":\"0.9.0\",\"sequence\":3,\"file\":\"nexus-os-0.9.0-linux-x64.deb\",\"size\":8317498,\"sha256\":\"3450ff967c23b06f3716a9930c0159e837281ece72d09bd244db12be1ec92910\"}",
-      "signature": "NLu3vngw0aziuvbRj5IkwAT3xwaM6bZ44KVpDV7AHuhorbABoEhAcFrW3YLP3VIc6+rTHHqkrSrf+QbQIML/Cg=="
+      "payload": "{\"schema\":1,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"desktop-linux\",\"arch\":\"x64\",\"version\":\"0.9.2\",\"sequence\":5,\"file\":\"nexus-os-0.9.2-linux-x64.deb\",\"size\":8327594,\"sha256\":\"cbcadcc9377811c9fb68111ef8eb1528fa678f27c54a80a1a5c7053970517907\"}",
+      "signature": "NwjmmrpMeTMcr/VETv1fqssEMqFNKzewLAAY9izUhCz3Tr6y6c5CcLapbuecJTFOyyHabxZGSGGJ9qmg2g2sBA=="
     },
     {
       "payload": "{\"schema\":1,\"product\":\"nexus-os\",\"channel\":\"stable\",\"target\":\"desktop-windows\",\"arch\":\"x64\",\"version\":\"0.9.0\",\"sequence\":3,\"file\":\"nexus-os-0.9.0-windows-x64.msi\",\"size\":8019968,\"sha256\":\"ee7554ad9665fd9a8aaa82ad7e84cfdc94199d9caa5462695f6884ea0a2ffba4\"}",
